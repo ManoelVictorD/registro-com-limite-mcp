@@ -1,0 +1,5 @@
+Contact: https://github.com/ManoelVictorD/registro-com-limite-mcp/security/advisories/new
+Expires: 2027-06-19T00:00:00.000Z
+Preferred-Languages: pt, en
+Canonical: https://manoelvictord.github.io/registro-com-limite-mcp/.well-known/security.txt
+Policy: https://github.com/ManoelVictorD/registro-com-limite-mcp/blob/main/SECURITY.md
