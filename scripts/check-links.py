@@ -223,8 +223,13 @@ def conferir_externo(url: str, timeout: float, tentativas: int):
             except urllib.error.HTTPError as erro:
                 ultimo = f"HTTP {erro.code} na tentativa {numero}"
                 if erro.code in (404, 410):
-                    if metodo == "GET":
+                    if metodo == "GET" and numero == tentativas:
                         return "morto", ultimo
+                    if metodo == "GET":
+                        # 404 pode ser deploy do Pages ainda em curso:
+                        # repete com espera crescente e só reprova
+                        # após esgotar as tentativas registradas.
+                        break
                     continue
                 if erro.code in (401, 403, 405, 429) and metodo == "HEAD":
                     continue
@@ -233,7 +238,7 @@ def conferir_externo(url: str, timeout: float, tentativas: int):
                 ultimo = f"{type(erro).__name__}: {erro} na tentativa {numero}"
                 break
         if numero < tentativas:
-            time.sleep(min(2**numero, 8))
+            time.sleep(min(5 * 2 ** (numero - 1), 60))
     return "aviso", f"sem confirmação após {tentativas} tentativas ({ultimo})"
 
 
