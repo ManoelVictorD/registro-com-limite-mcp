@@ -3,6 +3,7 @@
 Falha fechado ao passar do teto: nunca trunca em silencio, nunca
 guarda a resposta inteira antes de contar.
 """
+
 from __future__ import annotations
 
 LIMITE_BYTES = 5 * 1024 * 1024

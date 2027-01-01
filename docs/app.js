@@ -1,5 +1,5 @@
 "use strict";
-// Catraca de sessões, só textContent.
+// Só textContent.
 const OCIOSO = 300;
 const VIDA_MAXIMA = 3600;
 let relogio = 0;
