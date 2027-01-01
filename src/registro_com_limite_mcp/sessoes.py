@@ -1,6 +1,6 @@
 """Governador de sessões MCP: teto, ociosidade, vida máxima e despejo auditado.
 
-O defeito do caso CVE-2026-59490 era sessão sem teto e sem expiração,
+O defeito do caso CVE-2026-162304 era sessão sem teto e sem expiração,
 retida até reiniciar a aplicação. Aqui nenhuma sessão nasce sem prazo:
 teto global e por cliente, expiração por ociosidade, vida máxima
 absoluta e, quando o teto aperta, recusa ou despejo da sessão mais

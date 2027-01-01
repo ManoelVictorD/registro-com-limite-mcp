@@ -45,7 +45,7 @@ identificador de sessão em claro.
   DNS rebinding. Erro de sessão é genérico de propósito, sem
   distinguir desconhecida de expirada e sem ecoar o identificador.
 - Base do caso vencida: o workflow de frescor reprova quando a
-  validade de `data/caso.json` (caso CVE-2026-59490) vence.
+  validade de `data/caso.json` (caso CVE-2026-162304) vence.
 - Demonstração fora do ar: workflow de uptime de hora em hora
   falha e abre issue de alerta, que só fecha com recuperação
   verificada, nunca por silêncio.

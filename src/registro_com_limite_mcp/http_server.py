@@ -29,7 +29,7 @@ FERRAMENTAS = [
     ("saude_sessoes", "Garantias do governador e métricas atuais."),
     ("simular_carga_sessoes", "Simulação determinística provando que o teto segura sob carga."),
     ("consultar_valor_publico", "Valor público versionado por chave de conjunto fechado."),
-    ("explicar_caso", "Caso CVE-2026-59490 da base versionada, com fonte e validade."),
+    ("explicar_caso", "Caso CVE-2026-162304 da base versionada, com fonte e validade."),
     ("consultar_auditoria", "Eventos de sessão e auditoria, sem identificador em claro."),
 ]
 
