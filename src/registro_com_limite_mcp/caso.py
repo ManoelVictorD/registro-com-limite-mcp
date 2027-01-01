@@ -10,12 +10,12 @@ from __future__ import annotations
 import json
 
 # Projeto exige Python 3.12 ou mais novo: importlib.resources e nativo.
-from importlib import resources  # nosemgrep
+from importlib.resources import files as _arquivos_do_pacote
 from typing import Any
 
 
 def carregar_caso() -> dict[str, Any]:
-    texto = resources.files("registro_com_limite_mcp").joinpath("data/caso.json").read_text(encoding="utf-8")
+    texto = _arquivos_do_pacote("registro_com_limite_mcp").joinpath("data/caso.json").read_text(encoding="utf-8")
     dados: dict[str, Any] = json.loads(texto)
     return dados
 
